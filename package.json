@@ -1,10 +1,10 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "npm run setup && next build",
-    "build-only": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && npm run setup && next build",
+    "build-only": "node init && next build",
+    "start": "node init && next start",
     "setup": "node ./lib/setup.mjs"
   },
   "dependencies": {
